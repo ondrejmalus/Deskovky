@@ -1,0 +1,5 @@
+Monopoly;ano;3
+Člověče nezlob se;ano;2
+Carcassonne;ne;1
+Ahoj;ne;1
+Čau;ano;3
